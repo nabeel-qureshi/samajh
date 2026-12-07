@@ -12,6 +12,9 @@ what it means, what you could do, and what the result *can't* tell you.
 
 > Version 0.1, an early release. Feedback is very welcome: tell me where it confused you.
 
+📘 **New here? Read the [User Guide](docs/USER_GUIDE.md)**: from download to your first answer, step by step with screenshots
+(also as a [PDF](https://github.com/nabeel-qureshi/samajh/releases/latest)).
+
 ---
 
 ## Download and start (Windows, nothing to install)
