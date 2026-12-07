@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "samajh"
+version = "0.1.0"
+description = "Free, offline analytics for beginners: drop in CSV or Excel files, ask a plain-English question, get charts and a clear explanation."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Nabeel Qureshi" }]
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.2", "numpy>=1.26", "scipy>=1.11", "statsmodels>=0.14", "scikit-learn>=1.4",
+  "matplotlib>=3.8", "duckdb>=1.0", "openpyxl>=3.1", "fastapi>=0.110", "uvicorn>=0.29",
+  "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+samajh = "samajh.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["samajh*"]
+
+[tool.setuptools.package-data]
+samajh = ["static/*"]

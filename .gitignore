@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+# never commit real data
+datasets/
+*.csv
+*.xlsx
+!samples/*.csv
+!samples/*.xlsx
+!practice_data/**/*.csv
+!practice_data/**/*.xlsx
