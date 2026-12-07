@@ -4,7 +4,7 @@ from pathlib import Path
 from samajh.workspace import Workspace
 from samajh.recipes import BY_ID
 
-D = Path(sys.argv[1] if len(sys.argv) > 1 else "/mnt/user-data/uploads/LBS/Datasets")
+D = Path(sys.argv[1] if len(sys.argv) > 1 else "Datasets")
 
 def load(*files):
     ws = Workspace()
